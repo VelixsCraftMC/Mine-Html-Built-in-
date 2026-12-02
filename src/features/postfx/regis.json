@@ -1,0 +1,6 @@
+{
+  "id": "feature.postfx",
+  "version": "1.0.0",
+  "entry": "post-fx.js",
+  "dependencies": ["core.math", "shaders.render"]
+}

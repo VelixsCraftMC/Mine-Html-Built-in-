@@ -1,0 +1,5 @@
+{
+  "id": "feature.movement",
+  "version": "1.2.0",
+  "dependencies": ["core.math"]
+}

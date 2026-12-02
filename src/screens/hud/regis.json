@@ -1,0 +1,6 @@
+{
+  "id": "screens.hud",
+  "version": "1.0.0",
+  "entry": "hud-screen.js",
+  "dependencies": ["core.screen", "core.input", "feature.movement", "feature.camera", "feature.cinematic", "screens.chat"]
+}

@@ -1,0 +1,6 @@
+{
+  "id": "feature.debug",
+  "version": "1.0.0",
+  "entry": "debug-state.js",
+  "dependencies": ["core.platform", "feature.blocks", "feature.time", "feature.camera", "feature.movement"]
+}

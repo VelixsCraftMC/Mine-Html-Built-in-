@@ -1,0 +1,8 @@
+{
+  "id": "core.options",
+  "version": "1.1.0",
+  "entry": "options.js",
+  "dependencies": [
+    "core.storage"
+  ]
+}

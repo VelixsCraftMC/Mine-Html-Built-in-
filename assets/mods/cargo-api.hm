@@ -1,0 +1,17 @@
+{
+  "hm": 1,
+  "id": "cargo-api",
+  "name": "Cargo API",
+  "version": "1.0.0",
+  "authors": [
+    "MineHTML"
+  ],
+  "license": "MIT",
+  "library": true,
+  "description": "<white>Native mod API</> for MineHTML. Mods in the <yellow>.hm</> format get the full game context, every registry (screens, layers, controls, commands, tabs) and method patching, so they can change any part of the game. Adds the <gray>/mods</> command.",
+  "depends": {
+    "minecraft": "*"
+  },
+  "entry": "../../src/mods/cargo-api/mod.js",
+  "icon": "assets/mods/icons/cargo-api.png"
+}

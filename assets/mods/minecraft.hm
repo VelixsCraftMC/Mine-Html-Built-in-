@@ -1,0 +1,15 @@
+{
+  "hm": 1,
+  "id": "minecraft",
+  "name": "Minecraft",
+  "version": "26.3",
+  "order": -100,
+  "authors": [
+    "Mojang Studios"
+  ],
+  "description": "The base game. MineHTML runs it on touch screens in the browser. Every block, item, screen and command you see is registered through the same registries that mods use.",
+  "badges": [
+    "minecraft"
+  ],
+  "icon": "assets/mods/icons/minecraft.png"
+}

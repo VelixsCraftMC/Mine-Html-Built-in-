@@ -1,0 +1,6 @@
+{
+  "id": "screens.shaderpacks",
+  "version": "1.0.0",
+  "entry": "shaderpacks-screen.js",
+  "dependencies": ["core.screen", "ui", "feature.video", "shaders"]
+}

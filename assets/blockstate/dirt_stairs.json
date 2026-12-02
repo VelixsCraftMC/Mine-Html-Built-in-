@@ -1,0 +1,25 @@
+{
+  "id": "dirt_stairs",
+  "name": "Dirt Stairs",
+  "properties": {
+    "solid": true,
+    "hardness": 0.5,
+    "drops": "dirt_stairs",
+    "opaque": false,
+    "entity": "stairs",
+    "creative_tab": "natural"
+  },
+  "entity": {
+    "models": {
+      "geo": "entity/stairs/stairs.geo"
+    },
+    "textures": {
+      "main": "block/dirt"
+    }
+  },
+  "variants": {
+    "": {
+      "model": "block/dirt_stairs"
+    }
+  }
+}

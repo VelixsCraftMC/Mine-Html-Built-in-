@@ -1,0 +1,6 @@
+{
+  "id": "screens.ui-demo",
+  "version": "1.0.0",
+  "entry": "ui-demo-screen.js",
+  "dependencies": ["core.screen", "ui"]
+}

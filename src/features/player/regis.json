@@ -1,0 +1,15 @@
+{
+  "id": "feature.player",
+  "version": "1.6.0",
+  "dependencies": [
+    "shaders.render",
+    "core.options",
+    "core.math",
+    "feature.camera",
+    "shaders",
+    "core.clock",
+    "feature.death",
+    "feature.movement",
+    "feature.skin"
+  ]
+}

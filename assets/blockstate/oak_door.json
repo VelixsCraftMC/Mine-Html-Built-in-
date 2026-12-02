@@ -1,0 +1,26 @@
+{
+  "id": "oak_door",
+  "name": "Oak Door",
+  "properties": {
+    "solid": true,
+    "hardness": 3,
+    "drops": "oak_door",
+    "opaque": false,
+    "entity": "door"
+  },
+  "entity": {
+    "models": {
+      "door": "entity/door/door.geo"
+    },
+    "textures": {
+      "lower": "block/door_wood_lower",
+      "upper": "block/door_wood_upper",
+      "item": "item/door_wood"
+    }
+  },
+  "variants": {
+    "": {
+      "model": "block/oak_door"
+    }
+  }
+}

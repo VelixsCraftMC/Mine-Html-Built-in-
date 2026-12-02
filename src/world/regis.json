@@ -1,0 +1,6 @@
+{
+  "id": "world",
+  "version": "1.0.0",
+  "entry": "world.js",
+  "dependencies": ["core.registry", "shaders.render"]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "bedrock",
+  "name": "Bedrock",
+  "properties": {
+    "solid": true,
+    "hardness": -1,
+    "drops": null,
+    "creative": false
+  },
+  "variants": {
+    "": {
+      "model": "block/bedrock"
+    }
+  }
+}

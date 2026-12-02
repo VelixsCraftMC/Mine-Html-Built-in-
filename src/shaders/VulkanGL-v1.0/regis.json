@@ -1,0 +1,6 @@
+{
+  "id": "shaders.vulkangl",
+  "version": "1.0",
+  "entry": "pack.js",
+  "shaders": ["player", "sky", "sun", "stars", "glow", "clouds", "nametag", "block", "blockSolid", "wire", "shadow", "particle", "crack", "rain"]
+}

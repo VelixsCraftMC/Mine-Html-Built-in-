@@ -1,0 +1,13 @@
+{
+  "id": "screens.controls",
+  "version": "1.2.0",
+  "entry": "controls-screen.js",
+  "dependencies": [
+    "core.screen",
+    "core.options",
+    "feature.camera",
+    "ui",
+    "screens.options",
+    "feature.zoom"
+  ]
+}

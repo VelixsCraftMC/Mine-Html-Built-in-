@@ -1,0 +1,14 @@
+{
+  "id": "glass",
+  "name": "Glass",
+  "properties": {
+    "solid": true,
+    "hardness": 0.3,
+    "drops": "glass",
+    "render": "glass",
+    "creative_tab": "natural"
+  },
+  "variants": {
+    "": { "model": "block/glass" }
+  }
+}

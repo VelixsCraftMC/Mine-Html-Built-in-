@@ -1,0 +1,8 @@
+{
+  "hm": 1,
+  "id": "traverse",
+  "name": "Traverse",
+  "version": "1.0.0",
+  "description": "A biome expansion mod that embraces the simplistic nature of Minecraft biomes",
+  "icon": "assets/mods/icons/traverse.png"
+}

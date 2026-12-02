@@ -1,0 +1,14 @@
+{
+  "id": "dirt_slab",
+  "name": "Dirt Slab",
+  "properties": {
+    "solid": true,
+    "hardness": 0.5,
+    "drops": "dirt_slab",
+    "render": "model",
+    "creative_tab": "natural"
+  },
+  "variants": {
+    "": { "model": "block/dirt_slab" }
+  }
+}

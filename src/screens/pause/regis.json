@@ -1,0 +1,14 @@
+{
+  "id": "screens.pause",
+  "version": "1.0.0",
+  "entry": "pause-screen.js",
+  "dependencies": [
+    "core.screen",
+    "core.platform",
+    "feature.chat",
+    "feature.skin",
+    "screens.inventory",
+    "core.assets",
+    "screens.mods"
+  ]
+}

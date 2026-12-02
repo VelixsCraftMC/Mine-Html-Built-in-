@@ -1,0 +1,11 @@
+{
+  "id": "feature.weather",
+  "version": "1.0.1",
+  "dependencies": [
+    "shaders.render",
+    "shaders",
+    "core.clock",
+    "feature.camera",
+    "feature.blocks"
+  ]
+}

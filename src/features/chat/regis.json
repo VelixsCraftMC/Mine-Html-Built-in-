@@ -1,0 +1,6 @@
+{
+  "id": "feature.chat",
+  "version": "1.0.0",
+  "entry": "chat-log.js",
+  "dependencies": ["command"]
+}

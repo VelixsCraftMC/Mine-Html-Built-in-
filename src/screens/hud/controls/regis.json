@@ -1,0 +1,14 @@
+{
+  "id": "screens.hud.controls",
+  "version": "1.0.0",
+  "entry": "index.js",
+  "dependencies": [
+    "screens.hud",
+    "feature.debug",
+    "feature.blocks",
+    "feature.survival",
+    "feature.freecam",
+    "feature.freelock",
+    "feature.titlebar"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "screens.mods",
+  "version": "1.0.0",
+  "entry": "mods-screen.js",
+  "dependencies": [
+    "core.screen",
+    "core.platform",
+    "core.mods",
+    "core.assets",
+    "feature.chat",
+    "feature.placeholders",
+    "screens.pause",
+    "screens.debug-options",
+    "cargo",
+    "ui"
+  ]
+}

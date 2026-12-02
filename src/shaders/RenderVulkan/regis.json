@@ -1,0 +1,5 @@
+{
+  "id": "shaders.render",
+  "version": "1.5.0",
+  "dependencies": ["core.platform"]
+}

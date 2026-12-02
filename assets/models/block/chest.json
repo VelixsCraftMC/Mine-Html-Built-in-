@@ -1,0 +1,9 @@
+{
+  "parent": "block/cube_bottom_top",
+  "textures": {
+    "top": "block/chest_top",
+    "bottom": "block/chest_top",
+    "side": "block/chest_side",
+    "particle": "block/chest_top"
+  }
+}

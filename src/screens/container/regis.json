@@ -1,0 +1,6 @@
+{
+  "id": "screens.container",
+  "version": "1.0.0",
+  "entry": "container-screen.js",
+  "dependencies": ["core.screen", "core.platform", "feature.chat", "feature.blocks", "feature.inventory", "feature.chest", "feature.creative", "screens.inventory"]
+}

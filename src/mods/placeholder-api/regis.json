@@ -1,0 +1,6 @@
+{
+  "id": "mods.placeholder-api",
+  "version": "1.0.0",
+  "entry": "mod.js",
+  "dependencies": ["cargo", "feature.placeholders"]
+}

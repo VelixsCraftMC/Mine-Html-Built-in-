@@ -1,0 +1,6 @@
+{
+  "id": "ui",
+  "version": "1.0.0",
+  "entry": "ui-screen.js",
+  "dependencies": ["core.screen", "core.platform", "core.assets", "feature.chat", "feature.placeholders", "screens.pause", "screens.inventory"]
+}

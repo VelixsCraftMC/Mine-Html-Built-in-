@@ -1,0 +1,9 @@
+{
+  "id": "feature.effects",
+  "version": "1.0.0",
+  "entry": "sprite-particles.js",
+  "dependencies": [
+    "shaders.render",
+    "shaders"
+  ]
+}

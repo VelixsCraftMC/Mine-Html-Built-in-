@@ -1,0 +1,20 @@
+{
+  "id": "clock",
+  "name": "Clock",
+  "properties": {
+    "item_only": true,
+    "opaque": false,
+    "icon_mode": "2d",
+    "icon_texture": "item/clock",
+    "animation": {
+      "kind": "clock",
+      "frames": 64,
+      "offset": 0
+    }
+  },
+  "variants": {
+    "": {
+      "model": "block/clock"
+    }
+  }
+}

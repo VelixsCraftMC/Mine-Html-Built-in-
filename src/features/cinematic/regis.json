@@ -1,0 +1,6 @@
+{
+  "id": "feature.cinematic",
+  "version": "1.0.0",
+  "entry": "cinematic-camera.js",
+  "dependencies": ["core.platform", "feature.camera"]
+}

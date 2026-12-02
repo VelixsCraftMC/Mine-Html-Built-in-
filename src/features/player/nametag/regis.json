@@ -1,0 +1,5 @@
+{
+  "id": "feature.player.nametag",
+  "version": "1.0.1",
+  "dependencies": ["shaders.render", "feature.camera", "shaders", "feature.chat"]
+}

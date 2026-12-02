@@ -1,0 +1,6 @@
+{
+  "id": "render",
+  "version": "1.0.0",
+  "entry": "render-types.js",
+  "dependencies": ["core.math"]
+}

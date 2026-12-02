@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube_bottom_top",
+  "textures": {
+    "top": "block/grass_block_top",
+    "bottom": "block/dirt",
+    "side": "block/grass_block_side",
+    "overlay": "block/grass_block_side_overlay",
+    "particle": "block/dirt"
+  },
+  "tint": { "top": "grass", "overlay": "grass" },
+  "item_tint": { "temperature": 0.5, "downfall": 1.0 }
+}

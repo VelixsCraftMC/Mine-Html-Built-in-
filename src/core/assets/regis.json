@@ -1,0 +1,6 @@
+{
+  "id": "core.assets",
+  "version": "1.0.0",
+  "description": "Pengalihan jalur aset (PNG ganda dihapus, jalur lama diarahkan ke berkas yang dipertahankan)",
+  "dependencies": []
+}

@@ -1,0 +1,6 @@
+{
+  "id": "screens.keybinds",
+  "version": "1.0.0",
+  "entry": "keybinds-screen.js",
+  "dependencies": ["core.screen", "core.options", "ui", "feature.keybinds", "screens.controls"]
+}

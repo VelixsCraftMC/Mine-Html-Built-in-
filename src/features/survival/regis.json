@@ -1,0 +1,9 @@
+{
+  "id": "feature.survival",
+  "version": "1.0.0",
+  "entry": "vitals.js",
+  "dependencies": [
+    "feature.movement",
+    "feature.death"
+  ]
+}

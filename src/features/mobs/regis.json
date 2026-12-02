@@ -1,0 +1,14 @@
+{
+  "id": "feature.mobs",
+  "version": "1.0.0",
+  "entry": "index.js",
+  "dependencies": [
+    "core.registry",
+    "core.math",
+    "core.clock",
+    "shaders.render",
+    "shaders",
+    "feature.blocks",
+    "feature.geoitem"
+  ]
+}

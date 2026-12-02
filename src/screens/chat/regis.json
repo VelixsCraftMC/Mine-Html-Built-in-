@@ -1,0 +1,6 @@
+{
+  "id": "screens.chat",
+  "version": "1.0.0",
+  "entry": "chat-screen.js",
+  "dependencies": ["core.screen", "feature.chat", "command"]
+}

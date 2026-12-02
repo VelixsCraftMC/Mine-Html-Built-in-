@@ -1,0 +1,9 @@
+{
+  "id": "feature.zoom",
+  "version": "1.1.0",
+  "entry": "zoom.js",
+  "dependencies": [
+    "feature.camera",
+    "core.input"
+  ]
+}

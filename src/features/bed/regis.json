@@ -1,0 +1,12 @@
+{
+  "id": "feature.bed",
+  "version": "1.0.0",
+  "entry": "bed-store.js",
+  "dependencies": [
+    "feature.blocks",
+    "feature.chest",
+    "feature.inventory",
+    "feature.titlebar",
+    "render"
+  ]
+}

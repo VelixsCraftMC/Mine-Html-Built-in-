@@ -1,0 +1,12 @@
+{
+  "id": "screens.skin",
+  "version": "1.0.0",
+  "entry": "skin-screen.js",
+  "dependencies": [
+    "core.screen",
+    "core.platform",
+    "feature.chat",
+    "feature.skin",
+    "screens.pause"
+  ]
+}

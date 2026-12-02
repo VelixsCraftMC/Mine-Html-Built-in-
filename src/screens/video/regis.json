@@ -1,0 +1,6 @@
+{
+  "id": "screens.video",
+  "version": "1.0.0",
+  "entry": "video-screen.js",
+  "dependencies": ["feature.video", "ui"]
+}

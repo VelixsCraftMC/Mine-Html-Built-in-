@@ -1,0 +1,6 @@
+{
+  "id": "screens.debug-options",
+  "version": "1.0.0",
+  "entry": "debug-options-screen.js",
+  "dependencies": ["feature.debug", "feature.video", "ui"]
+}

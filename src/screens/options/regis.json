@@ -1,0 +1,6 @@
+{
+  "id": "screens.options",
+  "version": "1.0.0",
+  "entry": "options-screen.js",
+  "dependencies": ["core.options", "ui"]
+}

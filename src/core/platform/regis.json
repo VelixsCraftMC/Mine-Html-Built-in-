@@ -1,0 +1,5 @@
+{
+  "id": "core.platform",
+  "version": "1.0.0",
+  "entry": "device-guard.js"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "compass",
+  "name": "Compass",
+  "properties": {
+    "item_only": true,
+    "opaque": false,
+    "icon_mode": "2d",
+    "icon_texture": "item/compass",
+    "animation": {
+      "kind": "compass",
+      "frames": 32,
+      "offset": 16
+    }
+  },
+  "variants": {
+    "": {
+      "model": "block/compass"
+    }
+  }
+}

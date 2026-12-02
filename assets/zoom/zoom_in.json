@@ -1,0 +1,12 @@
+{
+  "_comment": "Animasi ZOOM IN. Satu objek = satu pilihan di Controls > Zoom... > Zoom In Animation. durationMs = lama animasi (0 = langsung); bezier = [x1, y1, x2, y2] seperti CSS cubic-bezier (x1/x2 di 0..1; y di atas 1 = melampaui sasaran lalu kembali/memantul). Tambah objek baru untuk gaya baru.",
+  "default": "smooth",
+  "animations": [
+    { "id": "smooth", "name": "Smooth", "durationMs": 260, "bezier": [0.22, 1, 0.36, 1] },
+    { "id": "quick", "name": "Quick", "durationMs": 120, "bezier": [0.25, 1, 0.5, 1] },
+    { "id": "slow", "name": "Slow", "durationMs": 520, "bezier": [0.33, 1, 0.68, 1] },
+    { "id": "cinematic", "name": "Cinematic", "durationMs": 800, "bezier": [0.65, 0, 0.35, 1] },
+    { "id": "bounce", "name": "Bounce", "durationMs": 440, "bezier": [0.34, 1.56, 0.64, 1] },
+    { "id": "instant", "name": "Instant", "durationMs": 0, "bezier": [0, 0, 1, 1] }
+  ]
+}

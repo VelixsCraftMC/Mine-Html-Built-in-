@@ -1,0 +1,24 @@
+{
+  "id": "red_bed",
+  "name": "Red Bed",
+  "properties": {
+    "solid": true,
+    "hardness": 0.2,
+    "drops": "red_bed",
+    "opaque": false,
+    "entity": "bed"
+  },
+  "entity": {
+    "models": {
+      "geo": "entity/bed/red_bed.geo"
+    },
+    "textures": {
+      "main": "entity/bed/red_bed"
+    }
+  },
+  "variants": {
+    "": {
+      "model": "block/red_bed"
+    }
+  }
+}

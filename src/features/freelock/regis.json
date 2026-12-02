@@ -1,0 +1,6 @@
+{
+  "id": "feature.freelock",
+  "version": "1.0.0",
+  "entry": "free-lock.js",
+  "dependencies": ["feature.camera", "feature.freecam"]
+}

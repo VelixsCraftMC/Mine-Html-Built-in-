@@ -1,0 +1,28 @@
+{
+  "id": "chest",
+  "name": "Chest",
+  "properties": {
+    "solid": true,
+    "hardness": 2.5,
+    "drops": "chest",
+    "opaque": false,
+    "entity": "chest"
+  },
+  "entity": {
+    "models": {
+      "normal": "entity/chest/chest_normal",
+      "left": "entity/chest/chest_left",
+      "right": "entity/chest/chest_right"
+    },
+    "textures": {
+      "normal": "entity/chest/normal",
+      "left": "entity/chest/normal_double",
+      "right": "entity/chest/normal_double"
+    }
+  },
+  "variants": {
+    "": {
+      "model": "block/chest"
+    }
+  }
+}

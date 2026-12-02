@@ -1,0 +1,6 @@
+{
+  "id": "feature.freecam",
+  "version": "1.0.0",
+  "entry": "free-cam.js",
+  "dependencies": ["feature.camera", "feature.blocks", "feature.movement"]
+}

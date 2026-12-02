@@ -1,0 +1,6 @@
+{
+  "id": "feature.placeholders",
+  "version": "1.0.0",
+  "entry": "format-text.js",
+  "dependencies": ["feature.chat"]
+}

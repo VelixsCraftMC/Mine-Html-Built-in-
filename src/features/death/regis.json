@@ -1,0 +1,9 @@
+{
+  "id": "feature.death",
+  "version": "1.0.0",
+  "entry": "death-state.js",
+  "dependencies": [
+    "shaders.render",
+    "shaders"
+  ]
+}

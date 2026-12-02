@@ -1,0 +1,15 @@
+{
+  "id": "screens.inventory",
+  "version": "1.0.0",
+  "entry": "inventory-screen.js",
+  "dependencies": [
+    "core.screen",
+    "feature.chat",
+    "feature.blocks",
+    "feature.inventory",
+    "feature.creative",
+    "feature.creative.tabs",
+    "feature.skin",
+    "core.assets"
+  ]
+}

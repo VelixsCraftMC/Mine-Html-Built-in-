@@ -1,0 +1,11 @@
+{
+  "hm": 1,
+  "id": "vistas",
+  "name": "Vistas",
+  "version": "1.0.0",
+  "description": "A tool for customizing the Panorama",
+  "icon": "assets/mods/icons/vistas.png",
+  "badges": [
+    "client"
+  ]
+}

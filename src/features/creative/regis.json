@@ -1,0 +1,6 @@
+{
+  "id": "feature.creative",
+  "version": "1.0.0",
+  "entry": "creative-tabs.js",
+  "dependencies": ["core.registry", "feature.blocks"]
+}

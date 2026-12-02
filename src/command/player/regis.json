@@ -1,0 +1,11 @@
+{
+  "id": "command.player",
+  "version": "1.0.0",
+  "dependencies": [
+    "command",
+    "feature.movement",
+    "feature.blocks",
+    "feature.death",
+    "feature.survival"
+  ]
+}

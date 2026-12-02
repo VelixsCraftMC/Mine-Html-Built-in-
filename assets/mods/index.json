@@ -1,0 +1,8 @@
+{
+  "mods": [
+    "assets/mods/minecraft.hm",
+    "assets/mods/cargo-api.hm",
+    "assets/mods/placeholder-api.hm",
+    "assets/mods/mods-screen.hm"
+  ]
+}

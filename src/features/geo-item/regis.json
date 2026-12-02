@@ -1,0 +1,6 @@
+{
+  "id": "feature.geoitem",
+  "version": "1.0.0",
+  "entry": "geo-item.js",
+  "dependencies": ["feature.blocks"]
+}

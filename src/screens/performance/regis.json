@@ -1,0 +1,6 @@
+{
+  "id": "screens.performance",
+  "version": "1.0.0",
+  "entry": "performance-screen.js",
+  "dependencies": ["core.screen", "core.platform", "ui", "feature.video"]
+}

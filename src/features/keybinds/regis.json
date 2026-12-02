@@ -1,0 +1,6 @@
+{
+  "id": "feature.keybinds",
+  "version": "1.0.0",
+  "entry": "keybinds.js",
+  "dependencies": ["core.input", "feature.blocks", "feature.inventory", "feature.camera", "feature.movement", "feature.zoom"]
+}

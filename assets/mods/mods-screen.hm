@@ -1,0 +1,29 @@
+{
+  "hm": 1,
+  "id": "mods-screen",
+  "name": "Mod Menu",
+  "version": "21.0.1",
+  "authors": [
+    "Prospector",
+    "haykam821",
+    "gniftygnome",
+    "TerraformersMC"
+  ],
+  "license": "MIT",
+  "links": {
+    "website": "https://modrinth.com/mod/modmenu",
+    "sources": "https://github.com/TerraformersMC/ModMenu",
+    "issues": "https://github.com/TerraformersMC/ModMenu/issues",
+    "discord": "https://discord.gg/jEGF5fb"
+  },
+  "description": "Adds a mod menu to view the list of mods you have installed.",
+  "depends": {
+    "cargo-api": "*",
+    "placeholder-api": "*"
+  },
+  "icon": "assets/mods/icons/mods-screen.png",
+  "badges": [
+    "client"
+  ],
+  "configScreen": "mods-options"
+}

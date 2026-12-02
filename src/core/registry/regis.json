@@ -1,0 +1,5 @@
+{
+  "id": "core.registry",
+  "version": "1.0.0",
+  "entry": "registry.js"
+}

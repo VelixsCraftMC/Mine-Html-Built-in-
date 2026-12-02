@@ -1,0 +1,5 @@
+{
+  "id": "feature.sky.sun",
+  "version": "1.0.1",
+  "dependencies": ["shaders.render", "feature.camera", "feature.sky", "shaders"]
+}

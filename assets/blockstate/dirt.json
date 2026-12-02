@@ -1,0 +1,15 @@
+{
+  "id": "dirt",
+  "name": "Dirt",
+  "properties": {
+    "solid": true,
+    "hardness": 0.5,
+    "drops": "dirt",
+    "creative_tab": "natural"
+  },
+  "variants": {
+    "": {
+      "model": "block/dirt"
+    }
+  }
+}

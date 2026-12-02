@@ -1,0 +1,6 @@
+{
+  "id": "screens.files",
+  "version": "1.0.0",
+  "entry": "files-screen.js",
+  "dependencies": ["core.screen", "feature.filemanager", "cargo"]
+}

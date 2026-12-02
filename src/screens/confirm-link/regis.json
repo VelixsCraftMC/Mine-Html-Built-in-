@@ -1,0 +1,6 @@
+{
+  "id": "screens.confirm-link",
+  "version": "1.0.0",
+  "entry": "confirm-link-screen.js",
+  "dependencies": ["ui"]
+}

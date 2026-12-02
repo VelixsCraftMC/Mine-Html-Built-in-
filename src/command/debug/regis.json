@@ -1,0 +1,5 @@
+{
+  "id": "command.debug",
+  "version": "1.0.0",
+  "dependencies": ["command", "feature.debug"]
+}

@@ -1,0 +1,9 @@
+{
+  "id": "feature.time",
+  "version": "1.3.0",
+  "entry": "world-clock.js",
+  "dependencies": [
+    "feature.sky",
+    "feature.weather"
+  ]
+}

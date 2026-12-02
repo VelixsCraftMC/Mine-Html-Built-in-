@@ -1,0 +1,17 @@
+{
+  "id": "cargo",
+  "version": "2.0.0",
+  "entry": "index.js",
+  "dependencies": [
+    "core.mods",
+    "core.storage",
+    "core.screen",
+    "world",
+    "screens",
+    "command",
+    "feature.creative",
+    "feature.blocks",
+    "feature.placeholders",
+    "feature.postfx"
+  ]
+}

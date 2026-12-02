@@ -1,0 +1,19 @@
+{
+  "id": "feature.blocks",
+  "version": "1.0.1",
+  "entry": "block-layer.js",
+  "dependencies": [
+    "core.math",
+    "shaders.render",
+    "shaders",
+    "feature.camera",
+    "feature.movement",
+    "feature.inventory",
+    "feature.time",
+    "core.clock",
+    "feature.death",
+    "feature.items",
+    "feature.survival",
+    "render"
+  ]
+}

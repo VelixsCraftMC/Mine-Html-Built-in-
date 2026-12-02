@@ -1,0 +1,6 @@
+{
+  "id": "screens.skin-options",
+  "version": "1.0.0",
+  "entry": "skin-options-screen.js",
+  "dependencies": ["ui"]
+}

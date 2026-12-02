@@ -1,0 +1,12 @@
+{
+  "id": "screens.hud.widgets",
+  "version": "1.0.0",
+  "entry": "create-control.js",
+  "dependencies": [
+    "screens.hud",
+    "feature.blocks",
+    "feature.inventory",
+    "feature.chat",
+    "feature.survival"
+  ]
+}

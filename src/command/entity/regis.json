@@ -1,0 +1,9 @@
+{
+  "id": "command.entity",
+  "version": "1.0.0",
+  "dependencies": [
+    "command",
+    "feature.mobs",
+    "feature.blocks"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "id": "command",
+  "version": "1.0.0",
+  "entry": "index.js",
+  "dependencies": ["core.registry", "feature.time", "feature.debug",
+    "feature.mobs"]
+}

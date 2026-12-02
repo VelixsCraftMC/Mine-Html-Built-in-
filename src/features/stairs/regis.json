@@ -1,0 +1,12 @@
+{
+  "id": "feature.stairs",
+  "version": "1.0.0",
+  "entry": "stair-store.js",
+  "dependencies": [
+    "feature.blocks",
+    "feature.chest",
+    "feature.door",
+    "feature.inventory",
+    "render"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "id": "command.word",
+  "version": "1.1.0",
+  "dependencies": [
+    "command",
+    "feature.time",
+    "feature.blocks",
+    "feature.weather"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "world.layers",
+  "version": "1.3.0",
+  "entry": "index.js",
+  "dependencies": [
+    "world",
+    "feature.sky",
+    "feature.sky.moon",
+    "feature.sky.stars",
+    "feature.sky.glow",
+    "feature.time",
+    "feature.player",
+    "feature.movement",
+    "feature.blocks",
+    "feature.mobs",
+    "feature.effects",
+    "feature.skin",
+    "feature.survival",
+    "feature.weather"
+  ]
+}

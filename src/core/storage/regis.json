@@ -1,0 +1,6 @@
+{
+  "id": "core.storage",
+  "version": "1.0.0",
+  "entry": "game-fs.js",
+  "dependencies": []
+}

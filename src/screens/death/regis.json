@@ -1,0 +1,6 @@
+{
+  "id": "screens.death",
+  "version": "1.0.0",
+  "entry": "death-screen.js",
+  "dependencies": ["core.screen", "core.platform", "feature.chat", "screens.pause", "feature.death"]
+}

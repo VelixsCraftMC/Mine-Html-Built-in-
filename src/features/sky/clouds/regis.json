@@ -1,0 +1,12 @@
+{
+  "id": "feature.sky.clouds",
+  "version": "1.0.2",
+  "dependencies": [
+    "shaders.render",
+    "feature.camera",
+    "feature.sky",
+    "feature.time",
+    "shaders",
+    "core.clock"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "hm": 1,
+  "id": "placeholder-api",
+  "name": "Placeholder API",
+  "version": "3.2.0",
+  "authors": [
+    "Patbox"
+  ],
+  "license": "LGPL-3.0",
+  "library": true,
+  "links": {
+    "website": "https://pb4.eu",
+    "sources": "https://github.com/Patbox/TextPlaceholderAPI"
+  },
+  "description": "<white>Simple api for mods</> allowing for <rb sat:0.8>user friendly</> formatting and <i>universal placeholders</>! Built-in: %player:name%, %game:name%, %mods:loaded%. Try /papi parse.",
+  "depends": {
+    "cargo-api": "*"
+  },
+  "entry": "../../src/mods/placeholder-api/mod.js",
+  "icon": "assets/mods/icons/placeholder-api.png"
+}

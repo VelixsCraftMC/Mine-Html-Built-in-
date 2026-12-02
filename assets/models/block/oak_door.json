@@ -1,0 +1,7 @@
+{
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "block/door_wood_lower",
+    "particle": "block/door_wood_lower"
+  }
+}

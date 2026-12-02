@@ -1,0 +1,6 @@
+{
+  "id": "feature.video",
+  "version": "1.0.0",
+  "entry": "video-settings.js",
+  "dependencies": ["core.options", "world", "feature.blocks", "shaders"]
+}

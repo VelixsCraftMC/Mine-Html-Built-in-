@@ -1,0 +1,6 @@
+{
+  "id": "core.screen",
+  "version": "1.0.0",
+  "entry": "screen-manager.js",
+  "dependencies": ["core.registry"]
+}

@@ -1,0 +1,8 @@
+{
+  "id": "feature.sky",
+  "version": "1.7.0",
+  "dependencies": [
+    "shaders.render",
+    "shaders"
+  ]
+}

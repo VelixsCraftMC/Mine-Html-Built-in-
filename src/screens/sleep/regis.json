@@ -1,0 +1,6 @@
+{
+  "id": "screens.sleep",
+  "version": "1.0.0",
+  "entry": "sleep-screen.js",
+  "dependencies": ["core.screen", "screens.chat", "screens.pause", "feature.chat", "feature.bed"]
+}

@@ -1,0 +1,6 @@
+{
+  "id": "core.mods",
+  "version": "2.0.0",
+  "entry": "mod-registry.js",
+  "dependencies": ["core.registry", "core.storage"]
+}

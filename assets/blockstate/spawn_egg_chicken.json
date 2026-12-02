@@ -1,0 +1,16 @@
+{
+  "id": "spawn_egg_chicken",
+  "name": "Chicken Spawn Egg",
+  "properties": {
+    "item_only": true,
+    "opaque": false,
+    "icon_mode": "2d",
+    "icon_texture": "item/spawn_egg_chicken",
+    "spawn_egg": "chicken"
+  },
+  "variants": {
+    "": {
+      "model": "block/spawn_egg_chicken"
+    }
+  }
+}

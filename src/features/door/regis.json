@@ -1,0 +1,11 @@
+{
+  "id": "feature.door",
+  "version": "1.0.0",
+  "entry": "door-store.js",
+  "dependencies": [
+    "feature.blocks",
+    "feature.chest",
+    "feature.inventory",
+    "render"
+  ]
+}

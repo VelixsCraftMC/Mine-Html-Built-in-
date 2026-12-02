@@ -1,0 +1,8 @@
+{
+  "id": "feature.skin",
+  "version": "1.0.0",
+  "entry": "skin-profile.js",
+  "dependencies": [
+    "feature.chat"
+  ]
+}

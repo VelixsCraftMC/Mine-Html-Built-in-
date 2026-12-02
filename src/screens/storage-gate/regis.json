@@ -1,0 +1,6 @@
+{
+  "id": "screens.storage-gate",
+  "version": "1.0.0",
+  "entry": "storage-gate.js",
+  "dependencies": ["ui", "core.storage", "feature.chat"]
+}

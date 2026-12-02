@@ -1,0 +1,29 @@
+{
+  "id": "grass_block",
+  "name": "Grass Block",
+  "properties": {
+    "solid": true,
+    "hardness": 0.6,
+    "drops": "dirt",
+    "creative_tab": "natural"
+  },
+  "variants": {
+    "": [
+      {
+        "model": "block/grass_block"
+      },
+      {
+        "model": "block/grass_block",
+        "y": 90
+      },
+      {
+        "model": "block/grass_block",
+        "y": 180
+      },
+      {
+        "model": "block/grass_block",
+        "y": 270
+      }
+    ]
+  }
+}

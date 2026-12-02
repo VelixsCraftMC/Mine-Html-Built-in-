@@ -1,0 +1,6 @@
+{
+  "id": "feature.filemanager",
+  "version": "1.0.0",
+  "entry": "file-manager.js",
+  "dependencies": ["core.storage", "core.mods"]
+}

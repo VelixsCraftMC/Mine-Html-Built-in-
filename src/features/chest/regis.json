@@ -1,0 +1,10 @@
+{
+  "id": "feature.chest",
+  "version": "1.0.0",
+  "entry": "chest-store.js",
+  "dependencies": [
+    "feature.blocks",
+    "feature.inventory",
+    "render"
+  ]
+}

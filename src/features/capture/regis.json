@@ -1,0 +1,6 @@
+{
+  "id": "feature.capture",
+  "version": "1.0.0",
+  "entry": "screenshot.js",
+  "dependencies": ["feature.chat", "core.platform", "screens.hud"]
+}

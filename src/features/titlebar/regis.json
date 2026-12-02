@@ -1,0 +1,6 @@
+{
+  "id": "feature.titlebar",
+  "version": "1.0.0",
+  "entry": "title-bar.js",
+  "dependencies": ["core.clock"]
+}

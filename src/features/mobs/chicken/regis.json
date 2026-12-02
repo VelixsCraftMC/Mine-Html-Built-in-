@@ -1,0 +1,8 @@
+{
+  "id": "feature.mobs.chicken",
+  "version": "1.0.0",
+  "entry": "chicken-type.js",
+  "dependencies": [
+    "feature.mobs"
+  ]
+}

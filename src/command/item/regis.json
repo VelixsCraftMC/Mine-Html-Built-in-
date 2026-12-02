@@ -1,0 +1,5 @@
+{
+  "id": "command.item",
+  "version": "1.0.0",
+  "dependencies": ["command", "feature.blocks", "feature.inventory"]
+}

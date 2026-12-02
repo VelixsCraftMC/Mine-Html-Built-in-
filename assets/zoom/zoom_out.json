@@ -1,0 +1,11 @@
+{
+  "_comment": "Animasi ZOOM OUT. Format sama dengan zoom_in.json; dipilih di Controls > Zoom... > Zoom Out Animation. Tanpa pilihan Bounce: zoom out berhenti di 1x (tidak bisa melampaui).",
+  "default": "smooth",
+  "animations": [
+    { "id": "smooth", "name": "Smooth", "durationMs": 220, "bezier": [0.22, 1, 0.36, 1] },
+    { "id": "quick", "name": "Quick", "durationMs": 100, "bezier": [0.25, 1, 0.5, 1] },
+    { "id": "slow", "name": "Slow", "durationMs": 480, "bezier": [0.33, 1, 0.68, 1] },
+    { "id": "cinematic", "name": "Cinematic", "durationMs": 800, "bezier": [0.65, 0, 0.35, 1] },
+    { "id": "instant", "name": "Instant", "durationMs": 0, "bezier": [0, 0, 1, 1] }
+  ]
+}
